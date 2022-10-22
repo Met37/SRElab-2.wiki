@@ -1,0 +1,43 @@
+*Date/Location:* 01-Oct-2022, Google Meet
+*Attendees:* Jannatul Ferdous Mirza (JFM), Anika Raisa (AR), Mahmuda Akhter Metu (M), Arin Rahman (A)
+*Start Time:* 11:00 PM
+*End Time:* 12:00 AM
+
+
+*Decisions*
+
+***
+
+* Deciding on sprint-2 backlog
+* Distributing tasks from sprint-2 backlog
+
+*Actions*
+
+***
+
+* Update Trello Board
+* Create and Update Slack new channel for sprint-2
+* Document project details in GitHub wiki pages
+* Marks input system
+* Admin and student database
+* Connect Login to database
+* Migration Logic
+* Migration System
+* Subject generation
+
+
+|_.Action     |_.Allocated team member(s)    |_.Deadline     |
+|1             |M       |16/10/2022 |
+|2             |JFM     |16/10/2022|
+|3             |M, JFM  |16/10/2022|
+|4             |JFM     |16/10/2022|
+|5             |M       |16/10/2022|
+|6             |A          |16/10/2022|
+|7             |JFM, M, AR               |16/10/2022|
+|8             |JFM, M, AR, A               |16/10/2022|
+|9             |A               |16/10/2022|
+
+
+
+*Prepared by Mahmuda Akter Metu*
+

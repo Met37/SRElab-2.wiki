@@ -1,0 +1,34 @@
+*Date/Location:* 13-Sept-2022, Google Meet
+*Attendees:* Jannatul Ferdous Mirza (JFM), Anika Raisa (AR), Mahmuda Akhter Metu (M), Arin Rahman (A)
+*Start Time:* 11:00 PM
+*End Time:* 11:50 PM
+
+
+*Decisions*
+
+***
+
+* Finding initial Objectives
+* Decide on project backlog
+
+*Actions*
+
+***
+
+* Create Trello Board
+* Create GitHub repository
+* Create Slack account
+* Document project details in GitHub wiki pages
+* Coding Standards identification
+* Finding proper documentation tools
+
+|_.Action     |_.Allocated team member(s)    |_.Deadline     |
+|1             |AR |16/09/2022 |
+|2             |M     |16/09/2022   |
+|3             |M      |16/09/2022|
+|4             |JFM               |16/09/2022|
+
+
+
+*Prepared by Jannatul Ferdous Mirza*
+

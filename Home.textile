@@ -1,0 +1,35 @@
+Welcome to the SRE-lab2 wiki!
+[BUP_Admission_Portal.pdf](https://github.com/Met37/SRE-lab/files/9391206/BUP_Admission_Portal.pdf)
+
+*Introduction to  BUP After-Admission Portal*
+
+*Link to the Project :* https://github.com/Met37/SRE-lab.git
+
+The after admission portal is an online based portal that targets to handle the process of post-admission examination. The admins and students who have passed the examination are the main users of the system - containing features to automate the distribution of students in the departments, allocating subjects and migrating students in case of vacancies. The software will be developed as an web application that uses HTML, CSS, JS, JQUERY at the frontend and PHP at the backend.
+
+*Features*
+* Admins will have pre-existing accounts.
+* After logging in, admins will be able to update marks of each student.
+* The marks from the database will follow a logic to automatically generate lists depicting the students who are eligible for attending viva and their respective subject allocation.
+* Students who are eligible for admission will be able to log in using their ID and a password sent to them via e-mail or phone message.
+* After logging in the student will be able to see their personal information filled out during registration for admission and their current allocated subject
+* A student will have the option to enable auto-migration if they wish to see if they can get their desired department.
+* The individual lists depicting students eligible for viva and the students who are allocated seats in which departments can be generated.
+
+*Admin*
+Admins with pre-existing accounts can log-in. They are able to input marks of the examination, generate lists depicting which students are eligible for viva, lists to depict which students are allocated in which department and publish these lists.
+
+*Students*
+Students will only be log-in after the viva phase of the admission process has been completed. A password for that respective student will be mailed or sent via phone message to that student for them to log-in using their ID. After logging in, the student will see their respective information and will be required to fill-up a form representing the department they want to get admitted to in order of their preference. Subject choice form will be unchangeable after submission
+
+*Subject Allocation*
+Subject will be allocated on basis of merit and that student's respective subject preference depending on availability of seats in that department. 
+
+*Migration*
+After allocation of a subject, the student will have the choice to enable auto-migration; a feature that will check if they can be allocated to a department of their higher preference depending on the vacancy in that department.
+
+*Database*
+MYSQL will be used to store the data of the admins and students.
+
+
+

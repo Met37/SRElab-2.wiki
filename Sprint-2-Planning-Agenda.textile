@@ -1,0 +1,29 @@
+*Date/Location:* 01-October-2022 on Google Meet
+
+*Information Updates/Remainders*
+
+***
+
+* The next 2-3 weeks, we are going to work on a project.
+* Everyone should be able to use git, GitHub wiki, Trello and Slack.
+
+*Decisions Needed*
+
+***
+
+* PHP & JS will be used to connect the backend with frontend.
+* MySql database framework will be used within Xampp application.
+* Laravel framework (for implementation purposes) will be used in the project.
+* Decisions about finding initial objectives and assigning roles.
+* Decisions about sprint-2 backlog.
+
+*General Items*
+
+***
+
+* The Trello board will be updated to keep track of the project backlog and sprint backlog. A member will update the board as per progress.
+* The workspace in Slack project to track the time the team uses. A member will create a separate channel for the sprints will need to be created to organize and carry out communication there.
+* The GitHub repository will be updated as per progress of the project
+* GitHub wiki pages are used to document the project details and progress.
+
+*Prepared by Mahmuda Akter Metu*

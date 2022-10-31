@@ -1,4 +1,4 @@
-*Date/Location:* 5-October-2022, Google Meet
+*Date/Location:* 21-October-2022, Google Meet
 *Attendees:* Jannatul Ferdous Mirza (JFM), Anika Raisa (AR), Mahmuda Akhter Metu (M), Arin Rahman (A)
 *Start Time:* 10:00 PM
 *End Time:* 12.00 AM
@@ -8,7 +8,7 @@
 
 ***
 
-* Deciding how to connect database
+* Deciding how to connect the database
 * How to resolve database errors
 
 *Actions*
@@ -25,10 +25,10 @@
 
 
 |_.Action     |_.Allocated team member(s)    |_.Deadline     |
-|i.             |A |5/10/2022 |
-|ii.             |M     |5/10/2022   |
-|iii.             |JFM      |5/10/2022|
-|iv.             |AR               |5/10/2022|
+|i.             |A |31/10/2022 |
+|ii.             |M     |31/10/2022   |
+|iii.             |JFM      |31/10/2022|
+|iv.             |AR               |31/10/2022|
 
 
 

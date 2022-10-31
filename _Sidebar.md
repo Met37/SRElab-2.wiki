@@ -6,5 +6,6 @@
   * [Meeting 2 Minutes](https://github.com/Met37/SRElab-2/wiki/Meeting-2-Minutes)
   * [Sprint-2 Planning Agenda](https://github.com/Met37/SRElab-2/wiki/Sprint-2-Planning-Agenda)
   * [Sprint-2 Planning Minutes](https://github.com/Met37/SRElab-2/wiki/Sprint-2-Planning-Minutes)
+  * [Meeting 3 Minutes](https://github.com/Met37/SRElab-2/wiki/Meeting-3-Minutes)
 
     

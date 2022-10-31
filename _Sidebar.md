@@ -1,5 +1,5 @@
 * [Home](https://github.com/Met37/SRE-lab/wiki)
-* SRS (https://github.com/Met37/SRElab-2/wiki/SRS)
+* [SRS](https://github.com/Met37/SRElab-2/wiki/SRS)
 * Meetings
   * [Sprint-1 Planning Agenda](https://github.com/Met37/SRElab-2/wiki/Sprint-1-Planning-Agenda)
   * [Sprint-1 Planning Minutes](https://github.com/Met37/SRElab-2/wiki/Sprint-1-Planning-Minutes)
